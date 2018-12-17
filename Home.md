@@ -1,1 +1,1 @@
-Welcome to the RadarKit wiki! By: MOHAMMED ISRAIL
+Welcome to the RadarKit wiki!
